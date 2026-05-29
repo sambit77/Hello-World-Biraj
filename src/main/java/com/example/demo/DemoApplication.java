@@ -9,6 +9,8 @@ public class DemoApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(DemoApplication.class, args);
     System.out.println("Hello, Your application is running now");
+
+    System.out.println("Biraj changed the code hjvcehgav...");
 	}
 
 }
